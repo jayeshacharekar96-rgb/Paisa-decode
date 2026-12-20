@@ -4,6 +4,11 @@ import { CoffeeStory } from './CoffeeStory';
 import { FinanceExplainer } from './compositions/FinanceExplainer';
 import { PaisaDecode3D } from './compositions/PaisaDecode3D';
 import {
+  StarbucksBank,
+  STARBUCKS_FPS,
+  STARBUCKS_TOTAL_FRAMES,
+} from './compositions/StarbucksBank';
+import {
   QuillShort,
   QUILL_SHORT_FPS,
   QUILL_SHORT_TOTAL_FRAMES,
@@ -17,6 +22,14 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="StarbucksBank"
+        component={StarbucksBank}
+        durationInFrames={STARBUCKS_TOTAL_FRAMES}
+        fps={STARBUCKS_FPS}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="QuillShort"
         component={QuillShort}

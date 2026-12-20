@@ -28,11 +28,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --config.strict-dep-builds=false
 
-      - name: Render QuillShort 50s Video
-        run: pnpm exec remotion render QuillShort exports/quill_short_50s.mp4
+      - name: Render StarbucksBank 1min Video
+        run: pnpm exec remotion render StarbucksBank exports/starbucks_bank_1min.mp4
 
       - name: Upload rendered video
         uses: actions/upload-artifact@v4
         with:
-          name: quill-short-50s-video
-          path: exports/quill_short_50s.mp4
+          name: starbucks-bank-1min-video
+          path: exports/starbucks_bank_1min.mp4

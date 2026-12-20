@@ -6,6 +6,9 @@ row footage/
 public/audio/*
 !public/audio/paisa-decode/
 !public/audio/quill-short/
+!public/audio/starbucks/
+!public/audio/bgm.wav
+!public/audio/sfx/
 public/scenes/
 *.mp4
 .DS_Store
