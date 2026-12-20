@@ -3,6 +3,7 @@ exports/
 out/
 projects/
 row footage/
-public/
+public/audio/
+public/scenes/
 *.mp4
 .DS_Store
