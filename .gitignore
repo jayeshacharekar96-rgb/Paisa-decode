@@ -1,0 +1,8 @@
+node_modules/
+exports/
+out/
+projects/
+row footage/
+public/
+*.mp4
+.DS_Store
