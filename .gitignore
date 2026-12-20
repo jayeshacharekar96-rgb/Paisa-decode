@@ -5,6 +5,7 @@ projects/
 row footage/
 public/audio/*
 !public/audio/paisa-decode/
+!public/audio/quill-short/
 public/scenes/
 *.mp4
 .DS_Store

@@ -28,11 +28,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --config.strict-dep-builds=false
 
-      - name: Render PaisaDecode3D Video
-        run: pnpm exec remotion render PaisaDecode3D exports/paisa_decode_1min.mp4
+      - name: Render QuillShort 50s Video
+        run: pnpm exec remotion render QuillShort exports/quill_short_50s.mp4
 
       - name: Upload rendered video
         uses: actions/upload-artifact@v4
         with:
-          name: paisa-decode-1min-video
-          path: exports/paisa_decode_1min.mp4
+          name: quill-short-50s-video
+          path: exports/quill_short_50s.mp4

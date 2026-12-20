@@ -3,6 +3,11 @@ import { Composition } from 'remotion';
 import { CoffeeStory } from './CoffeeStory';
 import { FinanceExplainer } from './compositions/FinanceExplainer';
 import { PaisaDecode3D } from './compositions/PaisaDecode3D';
+import {
+  QuillShort,
+  QUILL_SHORT_FPS,
+  QUILL_SHORT_TOTAL_FRAMES,
+} from './compositions/QuillShort';
 import { FPS, TOTAL_DURATION_FRAMES } from './data/scenes';
 import {
   PAISA_DECODE_FPS,
@@ -12,6 +17,14 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="QuillShort"
+        component={QuillShort}
+        durationInFrames={QUILL_SHORT_TOTAL_FRAMES}
+        fps={QUILL_SHORT_FPS}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="PaisaDecode3D"
         component={PaisaDecode3D}
