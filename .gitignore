@@ -3,7 +3,8 @@ exports/
 out/
 projects/
 row footage/
-public/audio/
+public/audio/*
+!public/audio/paisa-decode/
 public/scenes/
 *.mp4
 .DS_Store

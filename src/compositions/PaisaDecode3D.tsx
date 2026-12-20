@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   AbsoluteFill,
+  Audio,
   Img,
   interpolate,
   Sequence,
@@ -71,7 +72,10 @@ const WordByWordCaption: React.FC<{
   );
 };
 
-const SceneView: React.FC<{ scene: PaisaDecodeScene }> = ({ scene }) => {
+const SceneView: React.FC<{ scene: PaisaDecodeScene; audioPath: string }> = ({
+  scene,
+  audioPath,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -100,6 +104,7 @@ const SceneView: React.FC<{ scene: PaisaDecodeScene }> = ({ scene }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#090d16', opacity }}>
+      <Audio src={staticFile(audioPath)} />
       {/* Full-bleed 3D Isometric AI Visual with Ken Burns motion */}
       <AbsoluteFill style={{ overflow: 'hidden' }}>
         <Img
@@ -230,7 +235,7 @@ export const PaisaDecode3D: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#090d16' }}>
-      {PAISA_DECODE_SCENES.map((scene) => {
+      {PAISA_DECODE_SCENES.map((scene, index) => {
         const from = currentStart;
         currentStart += scene.durationInFrames;
         return (
@@ -239,7 +244,10 @@ export const PaisaDecode3D: React.FC = () => {
             from={from}
             durationInFrames={scene.durationInFrames}
           >
-            <SceneView scene={scene} />
+            <SceneView
+              scene={scene}
+              audioPath={`audio/paisa-decode/scene${index + 1}.mp3`}
+            />
           </Sequence>
         );
       })}
