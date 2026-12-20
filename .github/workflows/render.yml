@@ -26,7 +26,7 @@ jobs:
           cache: 'pnpm'
 
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile || pnpm install
+        run: pnpm install --config.strict-dep-builds=false
 
       - name: Render PaisaDecode3D Video
         run: pnpm exec remotion render PaisaDecode3D exports/paisa_decode_1min.mp4
